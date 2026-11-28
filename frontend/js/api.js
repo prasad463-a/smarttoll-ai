@@ -6,7 +6,7 @@ export const getApiBase = () => {
         return 'http://localhost:8080';
     }
     // Production cloud backend: Automatically used when opened on mobile, Vercel, or any other device!
-    return 'https://smarttoll-ai.onrender.com';
+    return 'https://smarttoll-ai-5kod.onrender.com';
 };
 
 // Helper for users to switch backend URL easily in production
